@@ -37,7 +37,7 @@ const Footer = () => {
       <div>
         <hr />
         <p className="py-5 text-sm text-center text-gray-900">
-          Copyright2025@sidd_ibraheem-All Right Reserved
+          Copyright2026@sidd_ibraheem-All Right Reserved
         </p>
       </div>
     </div>
